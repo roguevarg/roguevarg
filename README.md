@@ -1,4 +1,4 @@
-![RogueVarg](./roguevarg-banner-x-1500x500.png)
+![RogueVarg](./roguevarg-banner-1500x500.png)
 
 # RogueVarg
 
